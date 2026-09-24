@@ -1,6 +1,11 @@
 <!--
 Contexto mínimo para que quien revise entienda el cambio, sepa probarlo y conozca
 sus riesgos. El PR no es documentación: si una sección no aplica, escribir N/A.
+
+TÍTULO: si hay ticket, parte por su código entre corchetes. Después un verbo en
+infinitivo y el cambio en general, no el detalle de la implementación.
+
+  [LEC-200] Agregar modelo Organization que reemplazará a School
 -->
 
 ## 📝 Descripción
