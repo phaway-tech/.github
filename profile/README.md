@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://phaway.cl"><img src="https://img.shields.io/badge/phaway.cl-1B2B3C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTg5NTZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjxwYXRoIGQ9Ik0xMiAyYTE1IDE1IDAgMCAxIDQgMTAgMTUgMTUgMCAwIDEtNCAxMCAxNSAxNSAwIDAgMS00LTEwIDE1IDE1IDAgMCAxIDQtMTB6Ii8%2BPC9zdmc%2B" alt="Sitio web"></a>
-  <a href="https://www.instagram.com/fundacion_phaway/"><img src="https://img.shields.io/badge/Instagram-1B2B3C?style=for-the-badge&logo=instagram&logoColor=E8956A" alt="Instagram"></a>
-  <a href="https://x.com/FundacionPhaway"><img src="https://img.shields.io/badge/X-1B2B3C?style=for-the-badge&logo=x&logoColor=E8956A" alt="X"></a>
+  <a href="https://www.instagram.com/fundacion_phaway/"><img src="https://img.shields.io/badge/%40fundacion__phaway-1B2B3C?style=for-the-badge&logo=instagram&logoColor=E8956A" alt="Instagram"></a>
+  <a href="https://x.com/FundacionPhaway"><img src="https://img.shields.io/badge/%40FundacionPhaway-1B2B3C?style=for-the-badge&logo=x&logoColor=E8956A" alt="X"></a>
   <a href="mailto:contacto@phaway.cl"><img src="https://img.shields.io/badge/contacto@phaway.cl-1B2B3C?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTg5NTZBIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Im0yMiA3LTEwIDZMMiA3Ii8%2BPC9zdmc%2B" alt="Correo"></a>
 </p>
 
