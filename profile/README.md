@@ -23,16 +23,6 @@ y mejorar aprendizajes en comunidades de todo Chile.
 
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%"><h1>70.000+</h1>estudiantes</td>
-    <td align="center" width="33%"><h1>207</h1>comunas</td>
-    <td align="center" width="33%"><h1>700+</h1>bibliotecas</td>
-  </tr>
-</table>
-
-<br>
-
 ## 🧭 Nuestros proyectos
 
 <table>
